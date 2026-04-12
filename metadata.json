@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Albarq for Delivery",
+  "description": "A high-performance full-stack delivery application with a modern Arabic design system.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
